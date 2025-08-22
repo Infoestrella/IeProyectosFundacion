@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<view>
+    <columns>
+        <group name="main">
+            <column name="programid" order="100">
+                <widget type="text" fieldname="programid" />
+            </column>
+            <column name="date" order="110">
+                <widget type="date" fieldname="date"/>
+            </column>
+            <column name="customer" order="120">
+                <widget type="select" fieldname="codcliente">
+                    <values source="clientes" fieldcode="codcliente" fieldtitle="nombre"/>
+                </widget>
+            </column>
+            <column name="project" order="130">
+                <widget type="select" fieldname="idproyecto">
+                    <values source="proyectos" fieldcode="idproyecto" fieldtitle="nombre"/>
+                </widget>
+            </column>
+            <column name="program" order="140">
+                <widget type="select" fieldname="programid">
+                    <values source="proyectos_programas" fieldcode="programid" fieldtitle="programname"/>
+                </widget>
+            </column>
+            <column name="notes" order="150">
+                <widget type="text" fieldname="notes"/>
+            </column>
+        </group>
+    </columns>
+</view>

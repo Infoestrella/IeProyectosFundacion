@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<view>
+    <columns>
+        <group name="advanced" numcolumns="12" valign="bottom">
+            <column name="Tipo" numcolumns="2" order="84">
+                <widget type="select" fieldname="typeprojectid">
+                    <values source="proyectos_tipos" fieldcode="typeprojectid" fieldtitle="typeprojectname"/>
+                </widget>
+            </column>
+            <column name="Programa" numcolumns="2" order="85">
+                <widget type="select" fieldname="programid" onclick="EditProgram">
+                    <values source="proyectos_programas" fieldcode="programid" fieldtitle="programname"/>
+                </widget>
+             </column>
+            <column name="Concedidos FM" numcolumns="3" order="86">
+                <widget type="money" fieldname="eurosconcedidos"/>
+            </column>
+        </group>
+    </columns>
+</view>

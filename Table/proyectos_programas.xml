@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<table>
+    <column>
+        <name>programid</name>
+        <type>serial</type> //entero autonumérico
+        <null>NO</null>
+    </column>
+    <column>
+        <name>programname</name>
+        <type>character varying(100)</type>
+    </column>
+    <constraint>
+        <name>proyectos_programas_pkey</name>
+        <type>PRIMARY KEY (programid)</type>
+    </constraint>
+</table>

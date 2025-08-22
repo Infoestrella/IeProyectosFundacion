@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<view>
+    <columns>
+        <group name="main" numcolumns="12">
+            <column name="Tipo" numcolumns="2" order="80">
+                <widget type="select" fieldname="tasktypeid">
+                    <values source="tareas_tipos" fieldcode="tasktypeid" fieldtitle="tasktypename"/>
+                </widget>
+            </column>
+        </group>
+    </columns>
+</view>

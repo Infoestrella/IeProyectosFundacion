@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<table>
+    <column>
+        <name>tasktypeid</name>
+        <type>serial</type>
+        <null>NO</null>
+    </column>
+    <column>
+        <name>tasktypename</name>
+        <type>character varying(100)</type>
+    </column>
+    <constraint>
+        <name>tareas_tipos_pkey</name>
+        <type>PRIMARY KEY (tasktypeid)</type>
+    </constraint>
+</table>

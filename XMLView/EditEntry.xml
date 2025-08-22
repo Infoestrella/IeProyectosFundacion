@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<view>
+    <columns>
+        <group name="main" numcolumns="10">
+            <column name="programid" numcolumns="3" display="none">
+                <widget type="text" fieldname="programid" readonly="true"/>
+            </column>
+            <column name="date" numcolumns="3" order="110">
+                <widget type="date" fieldname="date"/>
+            </column>
+            <column name="customer" numcolumns="7" order="120">
+                <widget type="autocomplete" fieldname="codcliente">
+                    <values source="clientes" fieldcode="codcliente" fieldtitle="nombre"/>
+                </widget>
+            </column>
+        </group>
+        <group name="project" numcolumns="10">
+            <column name="project" numcolumns="5" order="130">
+                <widget type="autocomplete" fieldname="idproyecto">
+                    <values source="proyectos" fieldcode="idproyecto" fieldtitle="nombre"/>
+                </widget>
+            </column>
+            <column name="program" numcolumns="5" order="140">
+                <widget type="autocomplete" fieldname="programid" readonly="true">
+                    <values source="proyectos_programas" fieldcode="programid" fieldtitle="programname"/>
+                </widget>
+            </column>
+        </group>
+        <group name="observations" numcolumns="10">
+            <column name="notes" numcolumns="10" order="100">
+                <widget type="text" fieldname="notes"/>
+            </column>
+        </group>
+    </columns>
+</view>

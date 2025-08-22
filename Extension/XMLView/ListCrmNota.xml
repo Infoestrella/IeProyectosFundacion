@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<view>
+    <columns overwrite="true">
+        <column name="code" display="none" order="100">
+            <widget type="text" fieldname="id"/>
+        </column>
+        <column name="user" order="110">
+            <widget type="text" fieldname="nick"/>
+        </column>
+        <column name="contact" order="120">
+            <widget type="autocomplete" fieldname="idcontacto">
+                <values source="Contacto" fieldcode="idcontacto"/>
+            </widget>
+        </column>
+        <column name="observations" order="130">
+            <widget type="textarea" fieldname="observaciones"/>
+        </column>
+        <column name="date" display="right" order="190">
+            <widget type="date" fieldname="fecha"/>
+        </column>
+    </columns>
+</view>
