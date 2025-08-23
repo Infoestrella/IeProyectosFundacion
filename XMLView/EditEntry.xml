@@ -8,7 +8,7 @@
             <column name="date" numcolumns="3" order="110">
                 <widget type="date" fieldname="date"/>
             </column>
-            <column name="customer" numcolumns="7" order="120">
+            <column name="user" numcolumns="7" order="120">
                 <widget type="autocomplete" fieldname="codcliente">
                     <values source="clientes" fieldcode="codcliente" fieldtitle="nombre"/>
                 </widget>

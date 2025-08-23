@@ -8,7 +8,7 @@
             <column name="date" order="110">
                 <widget type="date" fieldname="date"/>
             </column>
-            <column name="customer" order="120">
+            <column name="user" order="120">
                 <widget type="select" fieldname="codcliente">
                     <values source="clientes" fieldcode="codcliente" fieldtitle="nombre"/>
                 </widget>
